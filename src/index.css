@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root {
+  --color-natural-slate: #1e293b;
+  --color-natural-charcoal: #0f172a;
+}
+
+body {
+  background: #111514 !important;
+  color: #e2e8f0;
+}
+
+/* Elegant light translucent card panels */
+.glass {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04);
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(16, 185, 129, 0.12);
+  box-shadow: 0 12px 40px rgba(15, 23, 42, 0.05);
+}
+
+.glass-panel-light {
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.02);
+}
+
+/* Retro and modern Game Card styles in Natural Light Theme */
+.game-card {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-bottom: 4px solid #10b981; /* Organic emerald bottom border */
+  border-radius: 1rem;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.03);
+}
+
+.game-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(16, 185, 129, 0.3);
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+}
+
+.game-card:active {
+  transform: translateY(1px);
+  border-bottom-width: 2px;
+}
+
+/* Warm orange/red threat accent for critical system elements */
+.game-card-threat {
+  background: rgba(254, 242, 242, 0.9);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-bottom: 4px solid #f87171;
+  box-shadow: 0 4px 20px rgba(239, 68, 68, 0.05);
+}
+
+.game-card-threat:hover {
+  border-color: rgba(239, 68, 68, 0.4);
+  box-shadow: 0 8px 25px rgba(239, 68, 68, 0.1);
+}
+
+/* Semi-transparent soft hexagonal grid lines representing GIS mapping overlay */
+.hex-grid {
+  background-image: 
+    linear-gradient(30deg, rgba(16, 185, 129, 0.03) 12%, transparent 12.5%, transparent 87%, rgba(16, 185, 129, 0.03) 87.5%, rgba(16, 185, 129, 0.03)),
+    linear-gradient(150deg, rgba(16, 185, 129, 0.03) 12%, transparent 12.5%, transparent 87%, rgba(16, 185, 129, 0.03) 87.5%, rgba(16, 185, 129, 0.03)),
+    linear-gradient(30deg, rgba(16, 185, 129, 0.03) 12%, transparent 12.5%, transparent 87%, rgba(16, 185, 129, 0.03) 87.5%, rgba(16, 185, 129, 0.03)),
+    linear-gradient(150deg, rgba(16, 185, 129, 0.03) 12%, transparent 12.5%, transparent 87%, rgba(16, 185, 129, 0.03) 87.5%, rgba(16, 185, 129, 0.03)),
+    linear-gradient(60deg, rgba(56, 189, 248, 0.02) 25%, transparent 25.5%, transparent 75%, rgba(56, 189, 248, 0.02) 75%, rgba(56, 189, 248, 0.02)),
+    linear-gradient(60deg, rgba(56, 189, 248, 0.02) 25%, transparent 25.5%, transparent 75%, rgba(56, 189, 248, 0.02) 75%, rgba(56, 189, 248, 0.02));
+  background-size: 80px 140px;
+  background-position: 0 0, 0 0, 40px 70px, 40px 70px, 0 0, 40px 70px;
+}
+
+/* Organic clean texts styling */
+.text-glow-cyan {
+  color: #0284c7;
+}
+
+.text-glow-pink {
+  color: #e11d48;
+}
+
+/* Interactive elements */
+.active-entity {
+  color: #10b981;
+  font-weight: 700;
+}
+
+.enemy-entity {
+  color: #ef4444;
+  font-weight: 700;
+}
+
+/* Adaptive stat bar animations */
+.stat-bar-outer {
+  height: 8px;
+  background: #f1f5f9;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+/* Webkit scrollbar cleaner */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom layout and grid aesthetics matching Natural Light Theme */
+.text-eco-green {
+  color: #059669;
+}
+.text-water-blue {
+  color: #0284c7;
+}
+.text-earth-tan {
+  color: #d97706;
+}
+.bg-eco-green {
+  background-color: #10b981;
+}
+.bg-water-blue {
+  background-color: #0ea5e9;
+}
+.bg-earth-tan {
+  background-color: #f59e0b;
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "RurNova",
+  "description": "Ein ökologischer Simulator für die Renaturierung der Rur-Aue. Bringe Industrie, Finanzen, Wissenschaft und Naturschutz mit einem Slot-gesteuerten Aktionskartensystem und fortschrittlicher Artenprogression in Einklang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
